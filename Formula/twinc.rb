@@ -1,8 +1,8 @@
 class Twinc < Formula
   desc "Two-panel file manager for the terminal in classic DOS commander style"
   homepage "https://github.com/wvdheiden/twinc"
-  url "https://github.com/wvdheiden/twinc/archive/refs/tags/v1.0.1.tar.gz"
-  sha256 "bec631ad1758279d5ea7d1d9899928a619061713c427e5f8116417fa3bb43ba8"
+  url "https://github.com/wvdheiden/twinc/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "acd9e876db02cb0086d3f507d4d07e7c933449c3666e0a2d3daff539cd1fa076"
   license "MIT"
   head "https://github.com/wvdheiden/twinc.git", branch: "main"
 
@@ -16,9 +16,9 @@ class Twinc < Formula
   def caveats
     <<~EOS
       To start twinc with `ncm` and have your shell follow the last directory
-      when you quit, add this to ~/.zshrc:
+      when you quit, add this to ~/.zshrc or ~/.bashrc:
 
-        source #{opt_pkgshare}/ncm.zsh
+        source #{opt_pkgshare}/ncm.sh
     EOS
   end
 
