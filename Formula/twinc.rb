@@ -1,6 +1,6 @@
 class Twinc < Formula
   desc "Two-panel file manager for the terminal in classic DOS commander style"
-  homepage "https://github.com/wvdheiden/twinc"
+  homepage "https://twinc.tech"
   url "https://github.com/wvdheiden/twinc/archive/refs/tags/v1.2.0.tar.gz"
   sha256 "33fdb8d1d9bc49346a420063c8a6ee7ead37a13bb138750ee21640fb63b1dd23"
   license "MIT"
